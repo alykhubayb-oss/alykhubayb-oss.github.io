@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-16",
+  "note": "Codes and offers shown in Deal Finder's Compare screen. Add only what the shop's own site or app shows. Dates are YYYY-MM-DD; entries past their expires date are hidden in the app. Leave code empty for offers that need no code.",
+  "coupons": [
+    {
+      "shop": "iShopping.pk",
+      "domain": "ishopping.pk",
+      "code": "",
+      "offer": "Extra 5% off Westpoint products when you pay by bank transfer",
+      "minSpend": 0,
+      "expires": "",
+      "source": "https://www.ishopping.pk/",
+      "checked": "2026-12-16"
+    }
+  ]
+}
