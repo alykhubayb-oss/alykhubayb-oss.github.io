@@ -1,0 +1,505 @@
+{
+ "asOf": "16 Dec 2026",
+ "note": "Each deal was checked on the bank's own discount page. Faysal Bank's deals come from its own listing on Peekaboo, the deals app the bank uses, because its website wasn't reachable. Terms and caps can change, so check with the restaurant before you pay.",
+ "sources": [
+  {
+   "bank": "Bank Alfalah",
+   "url": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "bank": "Bank AL Habib",
+   "url": "https://www.bankalhabib.com/platinum-discounts"
+  },
+  {
+   "bank": "Ideas Cafe (several banks)",
+   "url": "https://ideascafe.com/blogs/news/ideas-cafe-discounts-2026"
+  },
+  {
+   "bank": "Faysal Bank (Islamabad)",
+   "url": "https://peekaboo.guru/islamabad/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "bank": "Faysal Bank (Karachi)",
+   "url": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "bank": "JS Bank",
+   "url": "https://www.jsbl.com/discount-n-promotions/"
+  }
+ ],
+ "deals": [
+  {
+   "restaurant": "Ideas Cafe",
+   "city": "",
+   "bank": "Bank Alfalah",
+   "card": "Visa Infinite / Platinum",
+   "discount": 50,
+   "cap": "Rs 10,000 on Premier cards, Rs 5,000 on Platinum and Signature",
+   "days": "",
+   "validTill": "",
+   "source": "https://ideascafe.com/blogs/news/ideas-cafe-discounts-2026"
+  },
+  {
+   "restaurant": "Ideas Cafe",
+   "city": "",
+   "bank": "Askari Bank",
+   "card": "World Mastercard / Signature",
+   "discount": 40,
+   "cap": "",
+   "days": "",
+   "validTill": "",
+   "source": "https://ideascafe.com/blogs/news/ideas-cafe-discounts-2026"
+  },
+  {
+   "restaurant": "Ideas Cafe",
+   "city": "",
+   "bank": "Habib Metro",
+   "card": "Visa Platinum / Infinite",
+   "discount": 40,
+   "cap": "",
+   "days": "",
+   "validTill": "",
+   "source": "https://ideascafe.com/blogs/news/ideas-cafe-discounts-2026"
+  },
+  {
+   "restaurant": "Ideas Cafe",
+   "city": "",
+   "bank": "Meezan Bank",
+   "card": "Visa Infinite / World Mastercard",
+   "discount": 30,
+   "cap": "",
+   "days": "",
+   "validTill": "",
+   "source": "https://ideascafe.com/blogs/news/ideas-cafe-discounts-2026"
+  },
+  {
+   "restaurant": "Ideas Cafe",
+   "city": "",
+   "bank": "HBL",
+   "card": "Platinum / Prestige",
+   "discount": 25,
+   "cap": "",
+   "days": "",
+   "validTill": "",
+   "source": "https://ideascafe.com/blogs/news/ideas-cafe-discounts-2026"
+  },
+  {
+   "restaurant": "Ideas Cafe",
+   "city": "",
+   "bank": "Standard Chartered",
+   "card": "World Mastercard",
+   "discount": 20,
+   "cap": "",
+   "days": "",
+   "validTill": "",
+   "source": "https://ideascafe.com/blogs/news/ideas-cafe-discounts-2026"
+  },
+  {
+   "restaurant": "Angeethi",
+   "city": "",
+   "bank": "Bank Alfalah",
+   "card": "Bank Alfalah cards",
+   "discount": 0,
+   "cap": "Rs 5,000",
+   "days": "Wednesday",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Bundu Khan",
+   "city": "Islamabad (Centaurus Mall)",
+   "bank": "Bank Alfalah",
+   "card": "Premier cards",
+   "discount": 20,
+   "cap": "Rs 2,500",
+   "days": "Tuesday to Thursday",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Best Western Premier",
+   "city": "",
+   "bank": "Bank Alfalah",
+   "card": "Premier Platinum credit, Premier Signature debit",
+   "discount": 25,
+   "cap": "Rs 5,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Best Western Premier",
+   "city": "",
+   "bank": "Bank Alfalah",
+   "card": "Platinum credit, Signature debit",
+   "discount": 20,
+   "cap": "Rs 2,500",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Garden Cafe",
+   "city": "",
+   "bank": "Bank Alfalah",
+   "card": "Higher tier cards",
+   "discount": 20,
+   "cap": "Rs 5,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Garden Cafe",
+   "city": "",
+   "bank": "Bank Alfalah",
+   "card": "Other cards",
+   "discount": 15,
+   "cap": "Rs 3,500",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Mystique",
+   "city": "",
+   "bank": "Bank Alfalah",
+   "card": "Bank Alfalah cards",
+   "discount": 0,
+   "cap": "Rs 3,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Chaaye Khana",
+   "city": "Bhera, M2 service area",
+   "bank": "Bank Alfalah",
+   "card": "Platinum and Premier cards",
+   "discount": 15,
+   "cap": "Rs 5,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Chaaye Khana",
+   "city": "Bhera, M2 service area",
+   "bank": "Bank Alfalah",
+   "card": "Other cards",
+   "discount": 10,
+   "cap": "Rs 5,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Masala House Roof Top",
+   "city": "",
+   "bank": "Bank Alfalah",
+   "card": "Bank Alfalah cards",
+   "discount": 20,
+   "cap": "Rs 5,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Rumba Cafe",
+   "city": "Islamabad (F-6)",
+   "bank": "Bank Alfalah",
+   "card": "Top tier cards",
+   "discount": 20,
+   "cap": "Rs 3,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Rumba Cafe",
+   "city": "Islamabad (F-6)",
+   "bank": "Bank Alfalah",
+   "card": "Middle tier cards",
+   "discount": 15,
+   "cap": "Rs 2,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Rumba Cafe",
+   "city": "Islamabad (F-6)",
+   "bank": "Bank Alfalah",
+   "card": "Other cards",
+   "discount": 10,
+   "cap": "Rs 1,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Tapestry 7",
+   "city": "",
+   "bank": "Bank Alfalah",
+   "card": "All Bank Alfalah cards",
+   "discount": 40,
+   "cap": "Rs 4,000",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.bankalfalah.com/discount_category_type/dining"
+  },
+  {
+   "restaurant": "Kababjees",
+   "city": "Karachi, Hyderabad, Lahore, Multan, Attock",
+   "bank": "Bank AL Habib",
+   "card": "Visa Debit Platinum",
+   "discount": 0,
+   "cap": "Rs 1,500 per card per day, up to 4 times",
+   "days": "",
+   "validTill": "31 Mar 2027",
+   "source": "https://www.bankalhabib.com/discounts-platinum/kababjees_restaurant"
+  },
+  {
+   "restaurant": "Etcetera",
+   "city": "Islamabad",
+   "bank": "Faysal Bank",
+   "card": "Noor World credit card / Priority World debit card",
+   "discount": 50,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/islamabad/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Etcetera",
+   "city": "Islamabad",
+   "bank": "Faysal Bank",
+   "card": "Noor Platinum credit card / Platinum debit cards",
+   "discount": 40,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/islamabad/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Etcetera",
+   "city": "Islamabad",
+   "bank": "Faysal Bank",
+   "card": "Noor Gold credit card / Gold debit cards",
+   "discount": 30,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/islamabad/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Hulu Restaurant",
+   "city": "Karachi",
+   "bank": "Faysal Bank",
+   "card": "Noor World credit card / Priority World debit card",
+   "discount": 50,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Hulu Restaurant",
+   "city": "Karachi",
+   "bank": "Faysal Bank",
+   "card": "Noor Platinum credit card / Platinum debit cards",
+   "discount": 40,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Hulu Restaurant",
+   "city": "Karachi",
+   "bank": "Faysal Bank",
+   "card": "Noor Gold and Titanium credit cards / Gold debit cards",
+   "discount": 30,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Kiado Steak House",
+   "city": "Karachi",
+   "bank": "Faysal Bank",
+   "card": "Noor World credit card / Priority World debit card",
+   "discount": 50,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Kiado Steak House",
+   "city": "Karachi",
+   "bank": "Faysal Bank",
+   "card": "Noor Platinum credit card / Platinum debit cards",
+   "discount": 30,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Cafe Nù",
+   "city": "Karachi",
+   "bank": "Faysal Bank",
+   "card": "World and Platinum cards",
+   "discount": 25,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Cafe Nù",
+   "city": "Karachi",
+   "bank": "Faysal Bank",
+   "card": "Noor Gold and Titanium credit cards / Gold debit cards",
+   "discount": 20,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Sliders",
+   "city": "Karachi",
+   "bank": "Faysal Bank",
+   "card": "World and Platinum cards",
+   "discount": 25,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Sliders",
+   "city": "Karachi",
+   "bank": "Faysal Bank",
+   "card": "Noor Gold and Titanium credit cards / Gold debit cards",
+   "discount": 15,
+   "cap": "",
+   "days": "Every day",
+   "validTill": "",
+   "source": "https://peekaboo.guru/karachi/detail/44/faysal-bank-limited/discounts"
+  },
+  {
+   "restaurant": "Kababjees",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 40,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  },
+  {
+   "restaurant": "Bar.B.Q Tonight",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 40,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  },
+  {
+   "restaurant": "Eggspectation",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 40,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  },
+  {
+   "restaurant": "Kitchen Cuisine",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 40,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  },
+  {
+   "restaurant": "YUM Chinese & Thai",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 50,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  },
+  {
+   "restaurant": "English Tea House",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 50,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  },
+  {
+   "restaurant": "Chashni",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 50,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  },
+  {
+   "restaurant": "P.F. Chang's",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 50,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  },
+  {
+   "restaurant": "Tuscany Courtyard",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 50,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  },
+  {
+   "restaurant": "1969 & Time Goes On",
+   "city": "Islamabad",
+   "bank": "JS Bank",
+   "card": "JS Bank cards (top card tier)",
+   "discount": 50,
+   "cap": "The % depends on which JS card you have",
+   "days": "",
+   "validTill": "",
+   "source": "https://www.jsbl.com/discount-n-promotions/"
+  }
+ ]
+}
